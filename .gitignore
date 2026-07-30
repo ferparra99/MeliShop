@@ -1,0 +1,28 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.npmrc
+
+# Gradle
+backend/.gradle/
+backend/build/
+backend/gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+*.local.yml
+.env
+
+# Agent/Editor config
+.claude/
+
+# Logs
+*.log
